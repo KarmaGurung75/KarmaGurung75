@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
   width="860" height="432" viewBox="0 0 860 432" role="img" aria-labelledby="title desc">
 <title id="title">Contribution City</title>
-<desc id="desc">28 Dec 2025 – 28 Dec 2026. 14 contributions across 2 active days. Busiest day: 13. Each tile represents a day, with taller towers indicating more contributions.</desc>
+<desc id="desc">28 Dec 2025 – 28 Dec 2026. 15 contributions across 3 active days. Busiest day: 13. Each tile represents a day, with taller towers indicating more contributions.</desc>
 <defs>
 <linearGradient id="base" x2="1" y2="1">
   <stop stop-color="#0d1117"/>
@@ -457,12 +457,24 @@
 <use xlink:href="#tile" x="737.27" y="379.31"/>
 <use xlink:href="#tile" x="801.78" y="352.70"/>
 <use xlink:href="#tile" x="792.57" y="358.03"/>
+<g transform="translate(792.57 358.03)">
+<title>2026-12-28 · 1</title>
+<g clip-path="url(#above-ground)">
+  <g class="rise" style="--lift:4.00px;animation-delay:624ms">
+    <g transform="translate(0 -4.00)">
+      <path fill="#239a46" d="M-8.6 0 0 5V48H-8.6Z"/>
+      <path fill="#196c38" d="M8.6 0 0 5V48H8.6Z"/>
+      <path fill="#56e470" d="M0 -5 8.6 0 0 5 -8.6 0Z"/>
+    </g>
+  </g>
+</g>
+</g>
 </g>
 <g class="summary" font-size="14" font-weight="600" fill="#b8c6d6">
-  <text x="46" y="151" font-size="44" font-weight="800" fill="#58a6ff">14</text>
+  <text x="46" y="151" font-size="44" font-weight="800" fill="#58a6ff">15</text>
   <text x="48" y="175">contributions in the last year</text>
   <path d="M48 201H253" stroke="#39485d"/>
-  <text x="48" y="244" font-weight="800" font-size="29" fill="#2ad5ef">2</text>
+  <text x="48" y="244" font-weight="800" font-size="29" fill="#2ad5ef">3</text>
   <text x="48" y="267">Active days</text>
   <text x="166" y="244" font-weight="800" font-size="29" fill="#b08bfc">13</text>
   <text x="166" y="267">Busiest day</text>
