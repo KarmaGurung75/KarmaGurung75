@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="860" height="310" viewBox="0 0 860 310" role="img" aria-labelledby="title desc">
+<title id="title">GitHub Stats &amp; Trophies</title>
+<desc id="desc">450 contributions since April 2020. Longest streak 5 days. Current streak 0 days. Trophy ranks include Languages S, Joined 2020 S, Pull requests A, Experience A, Commits B, Repositories B.</desc>
+<defs>
+<linearGradient id="base" x2="1" y2="1">
+  <stop stop-color="#0d1117"/>
+  <stop offset=".54" stop-color="#161b22"/>
+  <stop offset="1" stop-color="#0d1117"/>
+</linearGradient>
+<clipPath id="frame"><rect width="860" height="310" rx="20"/></clipPath>
+<radialGradient id="blue">
+  <stop stop-color="#58a6ff" stop-opacity="0.4"/>
+  <stop offset=".58" stop-color="#58a6ff" stop-opacity=".09"/>
+  <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="green">
+  <stop stop-color="#39d353" stop-opacity="0.22"/>
+  <stop offset=".58" stop-color="#39d353" stop-opacity=".09"/>
+  <stop offset="1" stop-color="#39d353" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="purple">
+  <stop stop-color="#a371f7" stop-opacity="0.4"/>
+  <stop offset=".58" stop-color="#a371f7" stop-opacity=".09"/>
+  <stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="cyan">
+  <stop stop-color="#22d3ee" stop-opacity="0.22"/>
+  <stop offset=".58" stop-color="#22d3ee" stop-opacity=".09"/>
+  <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="prism" x2=".86" y2=".65"><stop offset="0%" stop-color="#53c7fd"/><stop offset="30%" stop-color="#d5ddff"/><stop offset="65%" stop-color="#b891ff"/><stop offset="100%" stop-color="#ff8eab"/></linearGradient>
+<linearGradient id="gold" x2=".86" y2=".65"><stop offset="0%" stop-color="#e49930"/><stop offset="30%" stop-color="#ffe9a2"/><stop offset="65%" stop-color="#ffd367"/><stop offset="100%" stop-color="#e6a031"/></linearGradient>
+<linearGradient id="silver" x2=".86" y2=".65"><stop offset="0%" stop-color="#7d9ebe"/><stop offset="30%" stop-color="#e5f4ff"/><stop offset="65%" stop-color="#bad0e7"/><stop offset="100%" stop-color="#7494b5"/></linearGradient>
+<linearGradient id="bronze" x2=".86" y2=".65"><stop offset="0%" stop-color="#c47957"/><stop offset="30%" stop-color="#ffe1bc"/><stop offset="65%" stop-color="#d69069"/><stop offset="100%" stop-color="#b16849"/></linearGradient>
+</defs>
+<style>
+  text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+  .heading {font-size:28px;font-weight:850;letter-spacing:-.5px;fill:#e6edf3}
+  .sub {font-size:13px;font-weight:600;letter-spacing:1px;fill:#a3afbc}
+  
+@media (prefers-reduced-motion:no-preference) {
+  .cup {animation:arrive .6s ease-out backwards}
+  @keyframes arrive {from {transform:translateY(5px);opacity:.3} to {transform:translateY(0);opacity:1}}
+}
+
+</style>
+<g clip-path="url(#frame)">
+  <rect width="860" height="310" fill="url(#base)"/>
+  <ellipse cx="138" cy="48" rx="206" ry="125" fill="url(#blue)"/>
+<ellipse cx="654" cy="55" rx="241" ry="112" fill="url(#green)"/>
+<ellipse cx="500" cy="276" rx="310" ry="100" fill="url(#purple)"/>
+<ellipse cx="830" cy="254" rx="170" ry="108" fill="url(#cyan)"/>
+  <rect x="28" y="26" width="804" height="256" rx="20"
+        fill="#08080c" fill-opacity=".5" stroke="#58a6ff" stroke-opacity=".5"/>
+  <text class="heading" x="46" y="62">GitHub Stats &amp; Trophies</text>
+  <text class="sub" x="806" y="60" text-anchor="end">Since Apr 2020</text>
+<path fill="none" stroke="#39485d" d="M48 156H812M302 87V135M558 87V135"/>
+<g text-anchor="middle">
+<g transform="translate(173 0)">
+  <text y="111" font-weight="850" font-size="32" fill="#58a6ff">450</text>
+  <text y="136" font-weight="600" font-size="14" fill="#b7c4d3">All-time contributions</text>
+</g>
+<g transform="translate(430 0)">
+  <text y="111" font-weight="850" font-size="32" fill="#2ad5ef">5 days</text>
+  <text y="136" font-weight="600" font-size="14" fill="#b7c4d3">Longest streak</text>
+</g>
+<g transform="translate(687 0)">
+  <text y="111" font-weight="850" font-size="32" fill="#b08bfc">0 days</text>
+  <text y="136" font-weight="600" font-size="14" fill="#b7c4d3">Current streak</text>
+</g>
+<g transform="translate(110 176)">
+  <g class="cup" style="animation-delay:0ms">
+    <path d="M-17 8H-30Q-29 27 -12 27M17 8H30Q29 27 12 27" stroke="url(#prism)" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <path fill="url(#prism)" d="M-20 3H20Q19 33 4 37V43Q4 48 13 48V52H-13V48Q-4 48 -4 43V37Q-19 33 -20 3Z"/>
+    <path d="M-15 7Q-15 22 -10 26L-8 28Q-12 20 -11 7Z" fill="#fff" opacity=".35"/>
+    <rect x="-22" width="44" height="5" rx="2.5" fill="url(#prism)"/>
+    <rect x="-17" y="51" width="34" height="5" rx="2" fill="url(#prism)"/>
+    <circle cy="18" r="11.5" fill="#101925" stroke="#f0f6fc" stroke-opacity=".44"/>
+    <text y="18.5" dominant-baseline="central" font-size="16" fill="#f0f6fc" font-weight="850">S</text>
+  </g>
+  <text y="80" fill="#e6edf3" font-size="14" font-weight="650">Languages</text>
+</g>
+<g transform="translate(238 176)">
+  <g class="cup" style="animation-delay:70ms">
+    <path d="M-17 8H-30Q-29 27 -12 27M17 8H30Q29 27 12 27" stroke="url(#prism)" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <path fill="url(#prism)" d="M-20 3H20Q19 33 4 37V43Q4 48 13 48V52H-13V48Q-4 48 -4 43V37Q-19 33 -20 3Z"/>
+    <path d="M-15 7Q-15 22 -10 26L-8 28Q-12 20 -11 7Z" fill="#fff" opacity=".35"/>
+    <rect x="-22" width="44" height="5" rx="2.5" fill="url(#prism)"/>
+    <rect x="-17" y="51" width="34" height="5" rx="2" fill="url(#prism)"/>
+    <circle cy="18" r="11.5" fill="#101925" stroke="#f0f6fc" stroke-opacity=".44"/>
+    <text y="18.5" dominant-baseline="central" font-size="16" fill="#f0f6fc" font-weight="850">S</text>
+  </g>
+  <text y="80" fill="#e6edf3" font-size="14" font-weight="650">Joined 2020</text>
+</g>
+<g transform="translate(366 176)">
+  <g class="cup" style="animation-delay:140ms">
+    <path d="M-17 8H-30Q-29 27 -12 27M17 8H30Q29 27 12 27" stroke="url(#gold)" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <path fill="url(#gold)" d="M-20 3H20Q19 33 4 37V43Q4 48 13 48V52H-13V48Q-4 48 -4 43V37Q-19 33 -20 3Z"/>
+    <path d="M-15 7Q-15 22 -10 26L-8 28Q-12 20 -11 7Z" fill="#fff" opacity=".35"/>
+    <rect x="-22" width="44" height="5" rx="2.5" fill="url(#gold)"/>
+    <rect x="-17" y="51" width="34" height="5" rx="2" fill="url(#gold)"/>
+    <circle cy="18" r="11.5" fill="#101925" stroke="#f0f6fc" stroke-opacity=".44"/>
+    <text y="18.5" dominant-baseline="central" font-size="16" fill="#f0f6fc" font-weight="850">A</text>
+  </g>
+  <text y="80" fill="#e6edf3" font-size="14" font-weight="650">Pull requests</text>
+</g>
+<g transform="translate(494 176)">
+  <g class="cup" style="animation-delay:210ms">
+    <path d="M-17 8H-30Q-29 27 -12 27M17 8H30Q29 27 12 27" stroke="url(#gold)" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <path fill="url(#gold)" d="M-20 3H20Q19 33 4 37V43Q4 48 13 48V52H-13V48Q-4 48 -4 43V37Q-19 33 -20 3Z"/>
+    <path d="M-15 7Q-15 22 -10 26L-8 28Q-12 20 -11 7Z" fill="#fff" opacity=".35"/>
+    <rect x="-22" width="44" height="5" rx="2.5" fill="url(#gold)"/>
+    <rect x="-17" y="51" width="34" height="5" rx="2" fill="url(#gold)"/>
+    <circle cy="18" r="11.5" fill="#101925" stroke="#f0f6fc" stroke-opacity=".44"/>
+    <text y="18.5" dominant-baseline="central" font-size="16" fill="#f0f6fc" font-weight="850">A</text>
+  </g>
+  <text y="80" fill="#e6edf3" font-size="14" font-weight="650">Experience</text>
+</g>
+<g transform="translate(622 176)">
+  <g class="cup" style="animation-delay:280ms">
+    <path d="M-17 8H-30Q-29 27 -12 27M17 8H30Q29 27 12 27" stroke="url(#silver)" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <path fill="url(#silver)" d="M-20 3H20Q19 33 4 37V43Q4 48 13 48V52H-13V48Q-4 48 -4 43V37Q-19 33 -20 3Z"/>
+    <path d="M-15 7Q-15 22 -10 26L-8 28Q-12 20 -11 7Z" fill="#fff" opacity=".35"/>
+    <rect x="-22" width="44" height="5" rx="2.5" fill="url(#silver)"/>
+    <rect x="-17" y="51" width="34" height="5" rx="2" fill="url(#silver)"/>
+    <circle cy="18" r="11.5" fill="#101925" stroke="#f0f6fc" stroke-opacity=".44"/>
+    <text y="18.5" dominant-baseline="central" font-size="16" fill="#f0f6fc" font-weight="850">B</text>
+  </g>
+  <text y="80" fill="#e6edf3" font-size="14" font-weight="650">Commits</text>
+</g>
+<g transform="translate(750 176)">
+  <g class="cup" style="animation-delay:350ms">
+    <path d="M-17 8H-30Q-29 27 -12 27M17 8H30Q29 27 12 27" stroke="url(#silver)" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <path fill="url(#silver)" d="M-20 3H20Q19 33 4 37V43Q4 48 13 48V52H-13V48Q-4 48 -4 43V37Q-19 33 -20 3Z"/>
+    <path d="M-15 7Q-15 22 -10 26L-8 28Q-12 20 -11 7Z" fill="#fff" opacity=".35"/>
+    <rect x="-22" width="44" height="5" rx="2.5" fill="url(#silver)"/>
+    <rect x="-17" y="51" width="34" height="5" rx="2" fill="url(#silver)"/>
+    <circle cy="18" r="11.5" fill="#101925" stroke="#f0f6fc" stroke-opacity=".44"/>
+    <text y="18.5" dominant-baseline="central" font-size="16" fill="#f0f6fc" font-weight="850">B</text>
+  </g>
+  <text y="80" fill="#e6edf3" font-size="14" font-weight="650">Repositories</text>
+</g>
+</g>
+  <rect x=".5" y=".5" width="859" height="309" rx="19.5" fill="none" stroke="#58a6ff" stroke-opacity=".62"/>
+</g>
+</svg>

@@ -1,0 +1,475 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="860" height="432" viewBox="0 0 860 432" role="img" aria-labelledby="title desc">
+<title id="title">Contribution City</title>
+<desc id="desc">28 Dec 2025 – 28 Dec 2026. 14 contributions across 2 active days. Busiest day: 13. Each tile represents a day, with taller towers indicating more contributions.</desc>
+<defs>
+<linearGradient id="base" x2="1" y2="1">
+  <stop stop-color="#0d1117"/>
+  <stop offset=".54" stop-color="#161b22"/>
+  <stop offset="1" stop-color="#0d1117"/>
+</linearGradient>
+<clipPath id="frame"><rect width="860" height="432" rx="20"/></clipPath>
+<radialGradient id="blue">
+  <stop stop-color="#58a6ff" stop-opacity="0.4"/>
+  <stop offset=".58" stop-color="#58a6ff" stop-opacity=".09"/>
+  <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="green">
+  <stop stop-color="#39d353" stop-opacity="0.22"/>
+  <stop offset=".58" stop-color="#39d353" stop-opacity=".09"/>
+  <stop offset="1" stop-color="#39d353" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="purple">
+  <stop stop-color="#a371f7" stop-opacity="0.4"/>
+  <stop offset=".58" stop-color="#a371f7" stop-opacity=".09"/>
+  <stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="cyan">
+  <stop stop-color="#22d3ee" stop-opacity="0.22"/>
+  <stop offset=".58" stop-color="#22d3ee" stop-opacity=".09"/>
+  <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+</radialGradient>
+
+<linearGradient id="paving" x1="0" y1="0" x2=".35" y2="1">
+  <stop stop-color="#334763"/><stop offset="1" stop-color="#253348"/>
+</linearGradient>
+<g id="tile">
+  <path fill="#1c2839" d="M-8.7 0 0 5 8.7 0v2.8L0 7.8 -8.7 2.8Z"/>
+  <path fill="#152031" d="M-8.7 0 0 5v2.8L-8.7 2.8Z"/>
+  <path fill="url(#paving)" d="M0 -5 8.7 0 0 5 -8.7 0Z"/>
+</g>
+<clipPath id="above-ground"><path d="M-8.7 -48H8.7V0L0 5 -8.7 0Z"/></clipPath>
+
+</defs>
+<style>
+  text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+  .heading {font-size:28px;font-weight:850;letter-spacing:-.5px;fill:#e6edf3}
+  .sub {font-size:13px;font-weight:600;letter-spacing:1px;fill:#a3afbc}
+  
+@media (prefers-reduced-motion:no-preference) {
+  .rise {animation:grow .85s cubic-bezier(.18,.75,.24,1) backwards}
+  @keyframes grow {from {transform:translateY(var(--lift))} to {transform:translateY(0)}}
+}
+@media (max-width:580px) {
+  .summary {transform:translate(-18px,-28px) scale(1.35)}
+  .period {transform:translate(-14px,-118px) scale(1.32)}
+}
+
+</style>
+<g clip-path="url(#frame)">
+  <rect width="860" height="432" fill="url(#base)"/>
+  <ellipse cx="138" cy="48" rx="206" ry="125" fill="url(#blue)"/>
+<ellipse cx="654" cy="55" rx="241" ry="112" fill="url(#green)"/>
+<ellipse cx="500" cy="398" rx="310" ry="100" fill="url(#purple)"/>
+<ellipse cx="830" cy="376" rx="170" ry="108" fill="url(#cyan)"/>
+  <rect x="28" y="26" width="804" height="378" rx="20"
+        fill="#08080c" fill-opacity=".5" stroke="#58a6ff" stroke-opacity=".5"/>
+  <text class="heading" x="46" y="62">Contribution City</text>
+  <text class="sub" x="47" y="85">28 Dec 2025 – 28 Dec 2026</text>
+<g aria-hidden="true">
+<use xlink:href="#tile" x="322.52" y="76.00"/>
+<use xlink:href="#tile" x="313.30" y="81.32"/>
+<use xlink:href="#tile" x="304.08" y="86.64"/>
+<use xlink:href="#tile" x="294.87" y="91.96"/>
+<use xlink:href="#tile" x="285.65" y="97.28"/>
+<use xlink:href="#tile" x="276.43" y="102.61"/>
+<use xlink:href="#tile" x="267.22" y="107.93"/>
+<use xlink:href="#tile" x="331.73" y="81.32"/>
+<use xlink:href="#tile" x="322.52" y="86.64"/>
+<use xlink:href="#tile" x="313.30" y="91.96"/>
+<use xlink:href="#tile" x="304.08" y="97.28"/>
+<use xlink:href="#tile" x="294.87" y="102.61"/>
+<use xlink:href="#tile" x="285.65" y="107.93"/>
+<use xlink:href="#tile" x="276.43" y="113.25"/>
+<use xlink:href="#tile" x="340.95" y="86.64"/>
+<use xlink:href="#tile" x="331.73" y="91.96"/>
+<use xlink:href="#tile" x="322.52" y="97.28"/>
+<use xlink:href="#tile" x="313.30" y="102.61"/>
+<g transform="translate(313.30 102.61)">
+<title>2026-01-14 · 13</title>
+<g clip-path="url(#above-ground)">
+  <g class="rise" style="--lift:36.40px;animation-delay:24ms">
+    <g transform="translate(0 -36.40)">
+      <path fill="#3686e0" d="M-8.6 0 0 5V48H-8.6Z"/>
+      <path fill="#205aab" d="M8.6 0 0 5V48H8.6Z"/>
+      <path fill="#80c3ff" d="M0 -5 8.6 0 0 5 -8.6 0Z"/>
+    </g>
+  </g>
+</g>
+</g>
+<use xlink:href="#tile" x="304.08" y="107.93"/>
+<use xlink:href="#tile" x="294.87" y="113.25"/>
+<use xlink:href="#tile" x="285.65" y="118.57"/>
+<use xlink:href="#tile" x="350.17" y="91.96"/>
+<use xlink:href="#tile" x="340.95" y="97.28"/>
+<use xlink:href="#tile" x="331.73" y="102.61"/>
+<use xlink:href="#tile" x="322.52" y="107.93"/>
+<use xlink:href="#tile" x="313.30" y="113.25"/>
+<use xlink:href="#tile" x="304.08" y="118.57"/>
+<use xlink:href="#tile" x="294.87" y="123.89"/>
+<use xlink:href="#tile" x="359.38" y="97.28"/>
+<use xlink:href="#tile" x="350.17" y="102.61"/>
+<use xlink:href="#tile" x="340.95" y="107.93"/>
+<use xlink:href="#tile" x="331.73" y="113.25"/>
+<use xlink:href="#tile" x="322.52" y="118.57"/>
+<use xlink:href="#tile" x="313.30" y="123.89"/>
+<use xlink:href="#tile" x="304.08" y="129.21"/>
+<use xlink:href="#tile" x="368.60" y="102.61"/>
+<use xlink:href="#tile" x="359.38" y="107.93"/>
+<use xlink:href="#tile" x="350.17" y="113.25"/>
+<use xlink:href="#tile" x="340.95" y="118.57"/>
+<use xlink:href="#tile" x="331.73" y="123.89"/>
+<use xlink:href="#tile" x="322.52" y="129.21"/>
+<use xlink:href="#tile" x="313.30" y="134.53"/>
+<use xlink:href="#tile" x="377.82" y="107.93"/>
+<use xlink:href="#tile" x="368.60" y="113.25"/>
+<use xlink:href="#tile" x="359.38" y="118.57"/>
+<use xlink:href="#tile" x="350.17" y="123.89"/>
+<use xlink:href="#tile" x="340.95" y="129.21"/>
+<use xlink:href="#tile" x="331.73" y="134.53"/>
+<use xlink:href="#tile" x="322.52" y="139.85"/>
+<use xlink:href="#tile" x="387.03" y="113.25"/>
+<use xlink:href="#tile" x="377.82" y="118.57"/>
+<use xlink:href="#tile" x="368.60" y="123.89"/>
+<use xlink:href="#tile" x="359.38" y="129.21"/>
+<use xlink:href="#tile" x="350.17" y="134.53"/>
+<use xlink:href="#tile" x="340.95" y="139.85"/>
+<use xlink:href="#tile" x="331.73" y="145.18"/>
+<use xlink:href="#tile" x="396.25" y="118.57"/>
+<use xlink:href="#tile" x="387.03" y="123.89"/>
+<use xlink:href="#tile" x="377.82" y="129.21"/>
+<use xlink:href="#tile" x="368.60" y="134.53"/>
+<use xlink:href="#tile" x="359.38" y="139.85"/>
+<use xlink:href="#tile" x="350.17" y="145.18"/>
+<use xlink:href="#tile" x="340.95" y="150.50"/>
+<use xlink:href="#tile" x="405.47" y="123.89"/>
+<use xlink:href="#tile" x="396.25" y="129.21"/>
+<use xlink:href="#tile" x="387.03" y="134.53"/>
+<use xlink:href="#tile" x="377.82" y="139.85"/>
+<use xlink:href="#tile" x="368.60" y="145.18"/>
+<use xlink:href="#tile" x="359.38" y="150.50"/>
+<use xlink:href="#tile" x="350.17" y="155.82"/>
+<use xlink:href="#tile" x="414.68" y="129.21"/>
+<use xlink:href="#tile" x="405.47" y="134.53"/>
+<use xlink:href="#tile" x="396.25" y="139.85"/>
+<use xlink:href="#tile" x="387.03" y="145.18"/>
+<use xlink:href="#tile" x="377.82" y="150.50"/>
+<use xlink:href="#tile" x="368.60" y="155.82"/>
+<use xlink:href="#tile" x="359.38" y="161.14"/>
+<use xlink:href="#tile" x="423.90" y="134.53"/>
+<use xlink:href="#tile" x="414.68" y="139.85"/>
+<use xlink:href="#tile" x="405.47" y="145.18"/>
+<use xlink:href="#tile" x="396.25" y="150.50"/>
+<use xlink:href="#tile" x="387.03" y="155.82"/>
+<use xlink:href="#tile" x="377.82" y="161.14"/>
+<use xlink:href="#tile" x="368.60" y="166.46"/>
+<use xlink:href="#tile" x="433.12" y="139.85"/>
+<use xlink:href="#tile" x="423.90" y="145.18"/>
+<use xlink:href="#tile" x="414.68" y="150.50"/>
+<use xlink:href="#tile" x="405.47" y="155.82"/>
+<use xlink:href="#tile" x="396.25" y="161.14"/>
+<use xlink:href="#tile" x="387.03" y="166.46"/>
+<use xlink:href="#tile" x="377.82" y="171.78"/>
+<use xlink:href="#tile" x="442.33" y="145.18"/>
+<use xlink:href="#tile" x="433.12" y="150.50"/>
+<use xlink:href="#tile" x="423.90" y="155.82"/>
+<use xlink:href="#tile" x="414.68" y="161.14"/>
+<use xlink:href="#tile" x="405.47" y="166.46"/>
+<use xlink:href="#tile" x="396.25" y="171.78"/>
+<use xlink:href="#tile" x="387.03" y="177.10"/>
+<use xlink:href="#tile" x="451.55" y="150.50"/>
+<use xlink:href="#tile" x="442.33" y="155.82"/>
+<use xlink:href="#tile" x="433.12" y="161.14"/>
+<use xlink:href="#tile" x="423.90" y="166.46"/>
+<use xlink:href="#tile" x="414.68" y="171.78"/>
+<use xlink:href="#tile" x="405.47" y="177.10"/>
+<use xlink:href="#tile" x="396.25" y="182.42"/>
+<use xlink:href="#tile" x="460.77" y="155.82"/>
+<use xlink:href="#tile" x="451.55" y="161.14"/>
+<use xlink:href="#tile" x="442.33" y="166.46"/>
+<use xlink:href="#tile" x="433.12" y="171.78"/>
+<use xlink:href="#tile" x="423.90" y="177.10"/>
+<use xlink:href="#tile" x="414.68" y="182.42"/>
+<use xlink:href="#tile" x="405.47" y="187.75"/>
+<use xlink:href="#tile" x="469.98" y="161.14"/>
+<use xlink:href="#tile" x="460.77" y="166.46"/>
+<use xlink:href="#tile" x="451.55" y="171.78"/>
+<use xlink:href="#tile" x="442.33" y="177.10"/>
+<use xlink:href="#tile" x="433.12" y="182.42"/>
+<use xlink:href="#tile" x="423.90" y="187.75"/>
+<use xlink:href="#tile" x="414.68" y="193.07"/>
+<use xlink:href="#tile" x="479.20" y="166.46"/>
+<use xlink:href="#tile" x="469.98" y="171.78"/>
+<use xlink:href="#tile" x="460.77" y="177.10"/>
+<use xlink:href="#tile" x="451.55" y="182.42"/>
+<use xlink:href="#tile" x="442.33" y="187.75"/>
+<use xlink:href="#tile" x="433.12" y="193.07"/>
+<use xlink:href="#tile" x="423.90" y="198.39"/>
+<use xlink:href="#tile" x="488.42" y="171.78"/>
+<use xlink:href="#tile" x="479.20" y="177.10"/>
+<use xlink:href="#tile" x="469.98" y="182.42"/>
+<use xlink:href="#tile" x="460.77" y="187.75"/>
+<use xlink:href="#tile" x="451.55" y="193.07"/>
+<use xlink:href="#tile" x="442.33" y="198.39"/>
+<use xlink:href="#tile" x="433.12" y="203.71"/>
+<use xlink:href="#tile" x="497.63" y="177.10"/>
+<use xlink:href="#tile" x="488.42" y="182.42"/>
+<use xlink:href="#tile" x="479.20" y="187.75"/>
+<use xlink:href="#tile" x="469.98" y="193.07"/>
+<use xlink:href="#tile" x="460.77" y="198.39"/>
+<use xlink:href="#tile" x="451.55" y="203.71"/>
+<use xlink:href="#tile" x="442.33" y="209.03"/>
+<use xlink:href="#tile" x="506.85" y="182.42"/>
+<use xlink:href="#tile" x="497.63" y="187.75"/>
+<use xlink:href="#tile" x="488.42" y="193.07"/>
+<use xlink:href="#tile" x="479.20" y="198.39"/>
+<use xlink:href="#tile" x="469.98" y="203.71"/>
+<use xlink:href="#tile" x="460.77" y="209.03"/>
+<use xlink:href="#tile" x="451.55" y="214.35"/>
+<use xlink:href="#tile" x="516.07" y="187.75"/>
+<use xlink:href="#tile" x="506.85" y="193.07"/>
+<use xlink:href="#tile" x="497.63" y="198.39"/>
+<use xlink:href="#tile" x="488.42" y="203.71"/>
+<use xlink:href="#tile" x="479.20" y="209.03"/>
+<use xlink:href="#tile" x="469.98" y="214.35"/>
+<use xlink:href="#tile" x="460.77" y="219.67"/>
+<use xlink:href="#tile" x="525.28" y="193.07"/>
+<use xlink:href="#tile" x="516.07" y="198.39"/>
+<use xlink:href="#tile" x="506.85" y="203.71"/>
+<use xlink:href="#tile" x="497.63" y="209.03"/>
+<use xlink:href="#tile" x="488.42" y="214.35"/>
+<use xlink:href="#tile" x="479.20" y="219.67"/>
+<use xlink:href="#tile" x="469.98" y="224.99"/>
+<use xlink:href="#tile" x="534.50" y="198.39"/>
+<use xlink:href="#tile" x="525.28" y="203.71"/>
+<use xlink:href="#tile" x="516.07" y="209.03"/>
+<use xlink:href="#tile" x="506.85" y="214.35"/>
+<use xlink:href="#tile" x="497.63" y="219.67"/>
+<use xlink:href="#tile" x="488.42" y="224.99"/>
+<use xlink:href="#tile" x="479.20" y="230.32"/>
+<use xlink:href="#tile" x="543.72" y="203.71"/>
+<use xlink:href="#tile" x="534.50" y="209.03"/>
+<use xlink:href="#tile" x="525.28" y="214.35"/>
+<use xlink:href="#tile" x="516.07" y="219.67"/>
+<use xlink:href="#tile" x="506.85" y="224.99"/>
+<use xlink:href="#tile" x="497.63" y="230.32"/>
+<use xlink:href="#tile" x="488.42" y="235.64"/>
+<use xlink:href="#tile" x="552.93" y="209.03"/>
+<use xlink:href="#tile" x="543.72" y="214.35"/>
+<use xlink:href="#tile" x="534.50" y="219.67"/>
+<use xlink:href="#tile" x="525.28" y="224.99"/>
+<use xlink:href="#tile" x="516.07" y="230.32"/>
+<use xlink:href="#tile" x="506.85" y="235.64"/>
+<use xlink:href="#tile" x="497.63" y="240.96"/>
+<use xlink:href="#tile" x="562.15" y="214.35"/>
+<use xlink:href="#tile" x="552.93" y="219.67"/>
+<use xlink:href="#tile" x="543.72" y="224.99"/>
+<use xlink:href="#tile" x="534.50" y="230.32"/>
+<use xlink:href="#tile" x="525.28" y="235.64"/>
+<use xlink:href="#tile" x="516.07" y="240.96"/>
+<use xlink:href="#tile" x="506.85" y="246.28"/>
+<use xlink:href="#tile" x="571.37" y="219.67"/>
+<use xlink:href="#tile" x="562.15" y="224.99"/>
+<use xlink:href="#tile" x="552.93" y="230.32"/>
+<use xlink:href="#tile" x="543.72" y="235.64"/>
+<use xlink:href="#tile" x="534.50" y="240.96"/>
+<use xlink:href="#tile" x="525.28" y="246.28"/>
+<use xlink:href="#tile" x="516.07" y="251.60"/>
+<use xlink:href="#tile" x="580.58" y="224.99"/>
+<use xlink:href="#tile" x="571.37" y="230.32"/>
+<use xlink:href="#tile" x="562.15" y="235.64"/>
+<use xlink:href="#tile" x="552.93" y="240.96"/>
+<use xlink:href="#tile" x="543.72" y="246.28"/>
+<use xlink:href="#tile" x="534.50" y="251.60"/>
+<use xlink:href="#tile" x="525.28" y="256.92"/>
+<use xlink:href="#tile" x="589.80" y="230.32"/>
+<use xlink:href="#tile" x="580.58" y="235.64"/>
+<use xlink:href="#tile" x="571.37" y="240.96"/>
+<use xlink:href="#tile" x="562.15" y="246.28"/>
+<use xlink:href="#tile" x="552.93" y="251.60"/>
+<use xlink:href="#tile" x="543.72" y="256.92"/>
+<use xlink:href="#tile" x="534.50" y="262.24"/>
+<use xlink:href="#tile" x="599.02" y="235.64"/>
+<use xlink:href="#tile" x="589.80" y="240.96"/>
+<use xlink:href="#tile" x="580.58" y="246.28"/>
+<use xlink:href="#tile" x="571.37" y="251.60"/>
+<use xlink:href="#tile" x="562.15" y="256.92"/>
+<use xlink:href="#tile" x="552.93" y="262.24"/>
+<use xlink:href="#tile" x="543.72" y="267.56"/>
+<use xlink:href="#tile" x="608.23" y="240.96"/>
+<use xlink:href="#tile" x="599.02" y="246.28"/>
+<use xlink:href="#tile" x="589.80" y="251.60"/>
+<use xlink:href="#tile" x="580.58" y="256.92"/>
+<use xlink:href="#tile" x="571.37" y="262.24"/>
+<use xlink:href="#tile" x="562.15" y="267.56"/>
+<use xlink:href="#tile" x="552.93" y="272.89"/>
+<use xlink:href="#tile" x="617.45" y="246.28"/>
+<use xlink:href="#tile" x="608.23" y="251.60"/>
+<use xlink:href="#tile" x="599.02" y="256.92"/>
+<use xlink:href="#tile" x="589.80" y="262.24"/>
+<use xlink:href="#tile" x="580.58" y="267.56"/>
+<use xlink:href="#tile" x="571.37" y="272.89"/>
+<use xlink:href="#tile" x="562.15" y="278.21"/>
+<use xlink:href="#tile" x="626.67" y="251.60"/>
+<use xlink:href="#tile" x="617.45" y="256.92"/>
+<use xlink:href="#tile" x="608.23" y="262.24"/>
+<use xlink:href="#tile" x="599.02" y="267.56"/>
+<use xlink:href="#tile" x="589.80" y="272.89"/>
+<use xlink:href="#tile" x="580.58" y="278.21"/>
+<use xlink:href="#tile" x="571.37" y="283.53"/>
+<use xlink:href="#tile" x="635.88" y="256.92"/>
+<use xlink:href="#tile" x="626.67" y="262.24"/>
+<use xlink:href="#tile" x="617.45" y="267.56"/>
+<use xlink:href="#tile" x="608.23" y="272.89"/>
+<use xlink:href="#tile" x="599.02" y="278.21"/>
+<use xlink:href="#tile" x="589.80" y="283.53"/>
+<use xlink:href="#tile" x="580.58" y="288.85"/>
+<use xlink:href="#tile" x="645.10" y="262.24"/>
+<use xlink:href="#tile" x="635.88" y="267.56"/>
+<use xlink:href="#tile" x="626.67" y="272.89"/>
+<use xlink:href="#tile" x="617.45" y="278.21"/>
+<use xlink:href="#tile" x="608.23" y="283.53"/>
+<use xlink:href="#tile" x="599.02" y="288.85"/>
+<use xlink:href="#tile" x="589.80" y="294.17"/>
+<use xlink:href="#tile" x="654.32" y="267.56"/>
+<use xlink:href="#tile" x="645.10" y="272.89"/>
+<use xlink:href="#tile" x="635.88" y="278.21"/>
+<g transform="translate(635.88 278.21)">
+<title>2026-09-08 · 1</title>
+<g clip-path="url(#above-ground)">
+  <g class="rise" style="--lift:4.00px;animation-delay:432ms">
+    <g transform="translate(0 -4.00)">
+      <path fill="#239a46" d="M-8.6 0 0 5V48H-8.6Z"/>
+      <path fill="#196c38" d="M8.6 0 0 5V48H8.6Z"/>
+      <path fill="#56e470" d="M0 -5 8.6 0 0 5 -8.6 0Z"/>
+    </g>
+  </g>
+</g>
+</g>
+<use xlink:href="#tile" x="626.67" y="283.53"/>
+<use xlink:href="#tile" x="617.45" y="288.85"/>
+<use xlink:href="#tile" x="608.23" y="294.17"/>
+<use xlink:href="#tile" x="599.02" y="299.49"/>
+<use xlink:href="#tile" x="663.53" y="272.89"/>
+<use xlink:href="#tile" x="654.32" y="278.21"/>
+<use xlink:href="#tile" x="645.10" y="283.53"/>
+<use xlink:href="#tile" x="635.88" y="288.85"/>
+<use xlink:href="#tile" x="626.67" y="294.17"/>
+<use xlink:href="#tile" x="617.45" y="299.49"/>
+<use xlink:href="#tile" x="608.23" y="304.81"/>
+<use xlink:href="#tile" x="672.75" y="278.21"/>
+<use xlink:href="#tile" x="663.53" y="283.53"/>
+<use xlink:href="#tile" x="654.32" y="288.85"/>
+<use xlink:href="#tile" x="645.10" y="294.17"/>
+<use xlink:href="#tile" x="635.88" y="299.49"/>
+<use xlink:href="#tile" x="626.67" y="304.81"/>
+<use xlink:href="#tile" x="617.45" y="310.13"/>
+<use xlink:href="#tile" x="681.97" y="283.53"/>
+<use xlink:href="#tile" x="672.75" y="288.85"/>
+<use xlink:href="#tile" x="663.53" y="294.17"/>
+<use xlink:href="#tile" x="654.32" y="299.49"/>
+<use xlink:href="#tile" x="645.10" y="304.81"/>
+<use xlink:href="#tile" x="635.88" y="310.13"/>
+<use xlink:href="#tile" x="626.67" y="315.46"/>
+<use xlink:href="#tile" x="691.18" y="288.85"/>
+<use xlink:href="#tile" x="681.97" y="294.17"/>
+<use xlink:href="#tile" x="672.75" y="299.49"/>
+<use xlink:href="#tile" x="663.53" y="304.81"/>
+<use xlink:href="#tile" x="654.32" y="310.13"/>
+<use xlink:href="#tile" x="645.10" y="315.46"/>
+<use xlink:href="#tile" x="635.88" y="320.78"/>
+<use xlink:href="#tile" x="700.40" y="294.17"/>
+<use xlink:href="#tile" x="691.18" y="299.49"/>
+<use xlink:href="#tile" x="681.97" y="304.81"/>
+<use xlink:href="#tile" x="672.75" y="310.13"/>
+<use xlink:href="#tile" x="663.53" y="315.46"/>
+<use xlink:href="#tile" x="654.32" y="320.78"/>
+<use xlink:href="#tile" x="645.10" y="326.10"/>
+<use xlink:href="#tile" x="709.62" y="299.49"/>
+<use xlink:href="#tile" x="700.40" y="304.81"/>
+<use xlink:href="#tile" x="691.18" y="310.13"/>
+<use xlink:href="#tile" x="681.97" y="315.46"/>
+<use xlink:href="#tile" x="672.75" y="320.78"/>
+<use xlink:href="#tile" x="663.53" y="326.10"/>
+<use xlink:href="#tile" x="654.32" y="331.42"/>
+<use xlink:href="#tile" x="718.83" y="304.81"/>
+<use xlink:href="#tile" x="709.62" y="310.13"/>
+<use xlink:href="#tile" x="700.40" y="315.46"/>
+<use xlink:href="#tile" x="691.18" y="320.78"/>
+<use xlink:href="#tile" x="681.97" y="326.10"/>
+<use xlink:href="#tile" x="672.75" y="331.42"/>
+<use xlink:href="#tile" x="663.53" y="336.74"/>
+<use xlink:href="#tile" x="728.05" y="310.13"/>
+<use xlink:href="#tile" x="718.83" y="315.46"/>
+<use xlink:href="#tile" x="709.62" y="320.78"/>
+<use xlink:href="#tile" x="700.40" y="326.10"/>
+<use xlink:href="#tile" x="691.18" y="331.42"/>
+<use xlink:href="#tile" x="681.97" y="336.74"/>
+<use xlink:href="#tile" x="672.75" y="342.06"/>
+<use xlink:href="#tile" x="737.27" y="315.46"/>
+<use xlink:href="#tile" x="728.05" y="320.78"/>
+<use xlink:href="#tile" x="718.83" y="326.10"/>
+<use xlink:href="#tile" x="709.62" y="331.42"/>
+<use xlink:href="#tile" x="700.40" y="336.74"/>
+<use xlink:href="#tile" x="691.18" y="342.06"/>
+<use xlink:href="#tile" x="681.97" y="347.38"/>
+<use xlink:href="#tile" x="746.48" y="320.78"/>
+<use xlink:href="#tile" x="737.27" y="326.10"/>
+<use xlink:href="#tile" x="728.05" y="331.42"/>
+<use xlink:href="#tile" x="718.83" y="336.74"/>
+<use xlink:href="#tile" x="709.62" y="342.06"/>
+<use xlink:href="#tile" x="700.40" y="347.38"/>
+<use xlink:href="#tile" x="691.18" y="352.70"/>
+<use xlink:href="#tile" x="755.70" y="326.10"/>
+<use xlink:href="#tile" x="746.48" y="331.42"/>
+<use xlink:href="#tile" x="737.27" y="336.74"/>
+<use xlink:href="#tile" x="728.05" y="342.06"/>
+<use xlink:href="#tile" x="718.83" y="347.38"/>
+<use xlink:href="#tile" x="709.62" y="352.70"/>
+<use xlink:href="#tile" x="700.40" y="358.03"/>
+<use xlink:href="#tile" x="764.92" y="331.42"/>
+<use xlink:href="#tile" x="755.70" y="336.74"/>
+<use xlink:href="#tile" x="746.48" y="342.06"/>
+<use xlink:href="#tile" x="737.27" y="347.38"/>
+<use xlink:href="#tile" x="728.05" y="352.70"/>
+<use xlink:href="#tile" x="718.83" y="358.03"/>
+<use xlink:href="#tile" x="709.62" y="363.35"/>
+<use xlink:href="#tile" x="774.13" y="336.74"/>
+<use xlink:href="#tile" x="764.92" y="342.06"/>
+<use xlink:href="#tile" x="755.70" y="347.38"/>
+<use xlink:href="#tile" x="746.48" y="352.70"/>
+<use xlink:href="#tile" x="737.27" y="358.03"/>
+<use xlink:href="#tile" x="728.05" y="363.35"/>
+<use xlink:href="#tile" x="718.83" y="368.67"/>
+<use xlink:href="#tile" x="783.35" y="342.06"/>
+<use xlink:href="#tile" x="774.13" y="347.38"/>
+<use xlink:href="#tile" x="764.92" y="352.70"/>
+<use xlink:href="#tile" x="755.70" y="358.03"/>
+<use xlink:href="#tile" x="746.48" y="363.35"/>
+<use xlink:href="#tile" x="737.27" y="368.67"/>
+<use xlink:href="#tile" x="728.05" y="373.99"/>
+<use xlink:href="#tile" x="792.57" y="347.38"/>
+<use xlink:href="#tile" x="783.35" y="352.70"/>
+<use xlink:href="#tile" x="774.13" y="358.03"/>
+<use xlink:href="#tile" x="764.92" y="363.35"/>
+<use xlink:href="#tile" x="755.70" y="368.67"/>
+<use xlink:href="#tile" x="746.48" y="373.99"/>
+<use xlink:href="#tile" x="737.27" y="379.31"/>
+<use xlink:href="#tile" x="801.78" y="352.70"/>
+<use xlink:href="#tile" x="792.57" y="358.03"/>
+</g>
+<g class="summary" font-size="14" font-weight="600" fill="#b8c6d6">
+  <text x="46" y="151" font-size="44" font-weight="800" fill="#58a6ff">14</text>
+  <text x="48" y="175">contributions in the last year</text>
+  <path d="M48 201H253" stroke="#39485d"/>
+  <text x="48" y="244" font-weight="800" font-size="29" fill="#2ad5ef">2</text>
+  <text x="48" y="267">Active days</text>
+  <text x="166" y="244" font-weight="800" font-size="29" fill="#b08bfc">13</text>
+  <text x="166" y="267">Busiest day</text>
+</g>
+<g class="period" font-size="14" fill="#a4b3c5">
+  <text x="48" y="377">@karmagurung75</text>
+</g>
+  <rect x=".5" y=".5" width="859" height="431" rx="19.5" fill="none" stroke="#58a6ff" stroke-opacity=".62"/>
+</g>
+</svg>

@@ -1,184 +1,57 @@
-<!-- ---------------------------------------------- Welcome Section ----------------------------------------------------------- -->
-<h1 align="center">
-  🙏 Welcome to Karma Gurung's profile! 🙏
-  <br>
-  <img src="https://github.com/KarmaGurung75/KarmaGurung75/blob/main/programmer.png" width="500px" height="380">
- </h1>
-<!--  --------------------------------------------------------------------------------------------------------------------------------- -->
- 
-<!--  --------------------------------------------------- Introduction Section -------------------------------------------------------- -->
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" alt="" height="30" width="30"> I'm Karma Gurung</h1>
+
 <p align="center">
- 👋 Hi, I'm Karma Gurung, full stack developer and UI/UX desiner from Nepal 
-  <br>
-  🔬Currently studying BSc(Hons) Computing in Softwarica College of IT & E-commerce
-  <br>
-  🎓 Graduated from Trinity International College  High School
-  <br>
-  📫 How to reach me: <a href="mailto: karma1661@gmailcom">karma1661@gmail.com</a>
-   <br>
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel-art developer at a desk beside a sunlit window" width="100%" />
 </p>
-<hr>
-<!-- ---------------------------------------------------------------------------------------------------------------------------------------- -->
 
-<!-- ------------------------------------------------------ Contact ME Section ------------------------------------------------------------- -->
+## Operating principles
 
-<h2 align="center"> Connect With Me: </h2>
+**About Me**
+
+I’m [Karma Tsundue Gurung](https://www.linkedin.com/in/karma-gurung75), a **graduate software engineer based in London, UK**. I’m looking for a role where I can design, build and test features, then support them in production.
+
+<pre><code>BUILD   = Simple interfaces
+TEST    = Realistic loads
+MEASURE = p95 response time</code></pre>
+
+## Platform toolkit
+
+<p><code>karmagurung75@github:~$ toolbox --list</code></p>
+
 <p align="center">
-<a href = "https://www.facebook.com/profile.php?id=100071678182462" alt="Facebook"><img src="https://img.icons8.com/fluent/48/000000/facebook-new.png"/></a>
-<a href = "https://www.instagram.com/karma_gurung_3/" alt="Instagram"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-<a href = "https://np.linkedin.com/in/karma-gurung75?trk=profile-badge" alt="Linkedin"><img src="https://img.icons8.com/color/48/000000/linkedin.png"/></a>
-<a href = "https://www.youtube.com/channel/UC_fW14BpFORCaaA4GT5P7Gw" alt="Youtube"><img src="https://img.icons8.com/color/48/000000/youtube-play.png"/></a>
-<a href = "http://karma-gurung.com/" alt="Portfilo"><img src="https://img.icons8.com/color/48/000000/domain--v1.png"/></a>
+  <img src="https://www.gitskins.com/api/section/stack?username=karmagurung75&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F63505288%3Fu%3D686a1bd22fc517045c0b745eed4f0e2dfadb1e20%26v%3D4" alt="Language stack across my GitHub repositories" width="100%" />
 </p>
-<!-- ------------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 
-<!-- ------------------------------------------------------------------ Counting Section ------------------------------------------------------------------------- -->
+<details>
+<summary><strong>Technical skills and development workflow</strong></summary>
+
+| Area | Skills and tools |
+| --- | --- |
+| Languages and web standards | JavaScript, Java, Python, SQL, HTML5, CSS3 |
+| Frontend | React.js, component-based architecture, responsive web design |
+| Backend and APIs | Node.js, Spring Boot, Hibernate/JPA, FastAPI, REST API design and integration |
+| Databases | PostgreSQL, MongoDB |
+| Cloud and infrastructure | AWS (ECS Fargate, ECR, ALB, CloudWatch, IAM), Docker, Linux command line, shell scripting |
+| Testing and quality | Jest, React Testing Library, JUnit, Locust, test-driven development (TDD), behaviour-driven development (BDD), cross-browser testing, debugging |
+| Developer tools | Git, [GitHub](https://github.com/KarmaGurung75), npm, Postman, VS Code |
+| Delivery | Agile, Scrum, code review, pull requests, software development life cycle (SDLC) |
+
+</details>
+
+## Service signals
+
 <p align="center">
-  <a href="https://github.com/Karmagurung75?tab=repositories&sort=stargazers">
-    <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/Karmagurung75?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/></a>
-  <a href="https://github.com/Karmagurung75?tab=followers">
-    <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/Karmagurung75?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
-   <a href="https://github.com/KarmaGurung75/Simple-View-Counter">
-    <img alt="views" title="GitHub profile views" src="https://komarev.com/ghpvc/?username=karmagurung75&color=622164&labelColor=79277A&style=for-the-badge&logo=views&label=Visitors&logoColor=white"/>    
-  </a>
-</p>
-<!-- ---------------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-
-<!-- --------------------------------------------------------------------------- Tools & Languages ----------------------------------------------------------------- -->
-<h2 align="center"> 🛠️ My Favorite Tools & Languages 🛠️ </h2>
-<br>
- <img src="https://github.com/KarmaGurung75/KarmaGurung75/blob/main/image_processing20210918-17862-nvbxxl.gif" width="45%" align="right">
-
-
-<h4 align="left"> 👨‍💻 Programming Languages </h4>
-<p align="left">
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="30" height="30"/> </a> 
-    &#8287;&#8287;&#8287;
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="30" height="30"/> </a>
-  &#8287;&#8287;&#8287;
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="30" height="30"/> </a>
-  &#8287;&#8287;&#8287;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="30" height="30"/> </a> 
-  &#8287;&#8287;&#8287;
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="30" height="30"/> </a> 
-  &#8287;&#8287;&#8287;
+  <img src="https://www.gitskins.com/api/section/stats?username=karmagurung75&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F63505288%3Fu%3D686a1bd22fc517045c0b745eed4f0e2dfadb1e20%26v%3D4" alt="GitHub stars, contributions, public repositories and followers" width="100%" />
 </p>
 
-
-<h4 align="left"> 🧰 Frameworks </h4>
-<p align="left"> 
-    <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="30" height="30"/> </a>
-  &#8287;&#8287;&#8287;
-    <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="30" height="30"/> </a> 
-  &#8287;&#8287;&#8287;
-    <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="30" height="30"/> </a>
-  &#8287;&#8287;&#8287;   
+<p align="center">
+  <img src="./assets/github-stats-trophies.svg" alt="GitHub stats and trophies, including all-time contributions, current and longest streaks, and six trophy ranks" width="100%" />
 </p>
 
+## Uptime in motion
 
-<h4 align="left"> 🗄️ Databases </h4>
-<p align="left">
- <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="30" height="30"/> </a> 
-  &#8287;&#8287;&#8287;
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="30" height="30"/> </a>
-  &#8287;&#8287;&#8287;   
+<p align="center">
+  <img src="./assets/contribution-city.svg" alt="A 3D city of my GitHub contributions over the past year. Taller towers show more active days." width="100%" />
 </p>
 
-
-<h4 align="left"> 💻 Software and tools </h4>
-<p align="left">
-    <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="30" height="30"/> </a>
-  &#8287;&#8287;&#8287;
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="30" height="30"/>
-    &#8287;&#8287;&#8287;
-    <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="30" height="30"/> </a>
-    &#8287;&#8287;&#8287;
-    <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="30" height="30"/> </a>
-    &#8287;&#8287;&#8287;
-    <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="30" height="30"/> </a>
-    &#8287;&#8287;&#8287;
-       <a href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pycharm.svg" alt="pycharm" width="30" height="30"/> </a>
-    &#8287;&#8287;&#8287;
-    <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="xd" width="30" height="30"/> </a>
-</p>
-<hr>
-<!-- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
- -->
-<!-- 
-------------------------------------------------------------------------- GitHub Stats --------------------------------------------------------------------------------- -->
-<h2 align="center">⚡My Stats ⚡</h2>
-<br>
-<p align=center>
-  <div align=center>
-    <a href="" title="Go to Source">
-      <img align="left" width=390 src="https://github-readme-streak-stats.herokuapp.com/?user=karmagurung75&theme=react&hide_border=false" alt="zumrudu-anka" />
-    </a>
-    <a href="" title="Go to Source">
-      <img align="right" width=390 src="https://github-readme-stats.vercel.app/api?username=karmagurung75&theme=react&show_icons=true&hide_border=false&count_private=true" />
-    </a>
-  </div>
-  <br><br><br><br><br><br><br><br><br>
-  
-  
-  <div align=center>
-    <a href="">
-      <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karmagurung75&langs_count=8&count_private=true&layout=compact&theme=react&bg_color=20232a&show_icons=true&hide_border=false" /></a>
- 
-  </div>
-  <br>
-  
-<!--  <img src="https://github-readme-activity-graph.cyclic.app/graph?username=karmagurung75&theme=react&bg_color=20232a&hide_border=true" width="100%"/> -->
-
-  
-</p>
-<hr>
-<!-- --------------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-<!-- -------------------------------------------------------------------- My Repo --------------------------------------------------------------------------------- -->
-
-<h2 align="center">👨‍💻 My Repositories 👨‍💻</h2>
-
-
-<h3 align="left" >📘 My open source projects </h3>
-<br>
-<div width="100%" align="center">
-<!--     https://github.com/anuraghazra/github-readme-stats -->
-  
-  <a align="left" href="https://github.com/KarmaGurung75/Web_Development_project.git" title="Web Development Project"><img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=karmagurung75&repo=Web_Development_project&theme=react&border_color=61dafb&border_radius=10" alt="Web_Development_project
-"></a>
-  <a align="right" href="https://github.com/KarmaGurung75/Computer-Basic-Info" title="Basic Computer Website"><img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=karmagurung75&repo=Computer-Basic-Info&theme=react&border_color=61dafb&border_radius=10"></a>
-</div>
-<br/><br/><br/><br/><br/><br/>
-<div width="100%" align="center">
-  <a align="left" href="https://github.com/KarmaGurung75/OOP_project.git" title="Simple Billing System"><img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=karmagurung75&repo=OOP_project&theme=react&border_color=61dafb&border_radius=10"></a>
-  <a align="right" href="https://github.com/KarmaGurung75/java_project.git" title="Student Management System"><img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=karmagurung75&repo=java_project&theme=react&border_color=61dafb&border_radius=10"></a>
-</div>
-<br><br><br><br><br><br>
-<h4 align="center">
-  <a href="https://github.com/KarmaGurung75?tab=repositories" title="Show Repositories">🔎 Show More 🔍</a>
-</h4>
-
-
-<h3 align="left" >📘 Project I have Contribute </h3>
-  <a align="left" href="https://github.com/SanifKandel/Neptter.git" title="Neptter"><img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=SanifKandel&repo=Neptter&theme=react&border_color=61dafb&border_radius=10"></a>
-<br/><br/><br/><br/><br/><br/>
-<h4 align="center">
-  <a href="https://github.com/KarmaGurung75?tab=repositories" title="Show Repositories">🔎 Show More 🔍</a>
-</h4>
-<hr>
-<h2 align="center"> 🏆 My Trophy 🏆</h2>
-<div align="center">
- <a href="https://github.com/karmagurung75/github-profile-trophy"> 
-  <img src="https://github-profile-trophy.vercel.app/?username=karmagurung75&theme=onedark" alt="karmagurung75" />
-</a>
-  </div>
- <hr>
-
-<h1 align="center">  🤦‍♂ Every Programmer Day 😫 </h1>
-<br>
- <img src="https://github.com/KarmaGurung75/KarmaGurung75/blob/main/ezgif.com-gif-maker.gif" width="100%" align="center">
-<!--  --------------------------------------------------------------------------------------------------------------------------------------------------- -->
-
-
-
-
-
+<p align="center"><sub>Karma Gurung · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-s4kg">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/Ezz08">@Ezz08</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
