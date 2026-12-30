@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
   width="860" height="310" viewBox="0 0 860 310" role="img" aria-labelledby="title desc">
 <title id="title">GitHub Stats &amp; Trophies</title>
-<desc id="desc">355 contributions since April 2020. Longest streak 5 days. Current streak 1 day. Trophy ranks include Languages S, Joined 2020 S, Pull requests AA, Experience AA, Commits B, Repositories B.</desc>
+<desc id="desc">355 contributions since April 2020. Longest streak 5 days. Current streak 0 days. Trophy ranks include Languages S, Joined 2020 S, Pull requests AA, Experience AA, Commits B, Repositories B.</desc>
 <defs>
 <linearGradient id="base" x2="1" y2="1">
   <stop stop-color="#0d1117"/>
@@ -66,7 +66,7 @@
   <text y="136" font-weight="600" font-size="14" fill="#b7c4d3">Longest streak</text>
 </g>
 <g transform="translate(687 0)">
-  <text y="111" font-weight="850" font-size="32" fill="#b08bfc">1 day</text>
+  <text y="111" font-weight="850" font-size="32" fill="#b08bfc">0 days</text>
   <text y="136" font-weight="600" font-size="14" fill="#b7c4d3">Current streak</text>
 </g>
 <g transform="translate(110 176)">
